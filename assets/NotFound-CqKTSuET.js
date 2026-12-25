@@ -1,1 +1,0 @@
-import{W as e,f as t}from"./index-C81oslSs.js";var n=e();function r(){return n.jsx(`main`,{className:`page`,style:{maxWidth:720},children:n.jsxs(t,{title:`页面不存在`,children:[`链接可能已失效。可以回到 `,n.jsx(`a`,{href:`#/`,children:`总览`}),`、`,n.jsx(`a`,{href:`#/map`,children:`问题地图`}),` 或 `,n.jsx(`a`,{href:`#/search`,children:`搜索`}),`。`]})})}export{r as default};
